@@ -1,0 +1,28 @@
+{
+    "state": "NVIDIA GPU raytracing showcase, 3 stress stages (~10 sec each) at 720p/1080p/4K. 720p avg 508.76 fps (baseline 520.33, Δ -2.22%) 1080p avg 246.67 fps (baseline 252.40, Δ -2.27%) 4K avg 245.30 fps (baseline 250.46, Δ -2.06%) Weighted Score = 508.76*1.0 + 246.67*2.5 + 245.30*6.0 = 2597.24 (baseline 2654.10) 4K carries 6x weight per fps vs 1x at 720p, so it dominates the composite.",
+    "questions": {
+        "regression": {
+            "type": "noul",
+            "instructions": "Does this run show a frame-time regression against baseline?"
+        },
+        "likely_cause": {
+            "type": "choice",
+            "instructions": "What is the most likely cause of the regression?",
+            "criteria": {
+                "driver_stutter": "Driver-level shader compilation or pipeline stutter",
+                "thermal_throttle": "GPU clock throttling from sustained thermal load",
+                "cpu_bound": "CPU-side bottleneck, e.g. draw call overhead or physics",
+                "vram_pressure": "Texture/VRAM budget exceeded, causing streaming stalls"
+            }
+        },
+        "severity": {
+            "type": "score",
+            "instructions": "Weight severity by each tier's contribution to the composite Score, since 4K dominates at this weighting.How severe is this regression for a shipping build?",
+            "criteria": [
+                "Negligible",
+                "Noticeable",
+                "Blocking"
+            ]
+        }
+    }
+}
