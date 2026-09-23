@@ -37,6 +37,9 @@ class LlamaServerClient:
             "post_sampling_probs": True,  # report probability AFTER grammar masking
             "cache_prompt": True,  # reuse via --ctx-checkpoints (--cache-reuse appears to be ignored in this build)
             "temperature": 1.0,  # identity scaling — preserves the graded shape needed for score/confidence
+            "top_p": 1.0,  # explictly override default top_p,top_k,min_p from /props; safegaurd against many options + clipping low prob labels
+            "top_k": 0,
+            "min_p": 0.0,
         }
         r = requests.post(f"{self.base_url}/completion", json=payload, timeout=self.timeout)
         r.raise_for_status()

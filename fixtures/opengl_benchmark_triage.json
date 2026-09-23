@@ -3,25 +3,26 @@
     "questions": {
         "regression": {
             "type": "noul",
-            "instructions": "Does this run show a frame-time regression against baseline?"
+            "instructions": "Does this data show a frame-time delta against baseline?"
         },
         "likely_cause": {
             "type": "choice",
-            "instructions": "What is the most likely cause of the regression?",
+            "instructions": "What best explains the observed delta against baseline?",
             "criteria": {
                 "driver_stutter": "Driver-level shader compilation or pipeline stutter",
                 "thermal_throttle": "GPU clock throttling from sustained thermal load",
                 "cpu_bound": "CPU-side bottleneck, e.g. draw call overhead or physics",
-                "vram_pressure": "Texture/VRAM budget exceeded, causing streaming stalls"
+                "vram_pressure": "Texture/VRAM budget exceeded, causing streaming stalls",
+                "measurement_noise": "Run-to-run variance; the delta is within normal spread and no underlying cause is needed"
             }
         },
         "severity": {
             "type": "score",
-            "instructions": "Weight severity by each tier's contribution to the composite Score, since 4K dominates at this weighting.How severe is this regression for a shipping build?",
+            "instructions": "Weight severity by each tier's contribution to the composite Score, since 4K dominates at this weighting. How severe is the observed delta for a shipping build?",
             "criteria": [
-                "Negligible",
-                "Noticeable",
-                "Blocking"
+                "Negligible: within normal run-to-run variance",
+                "Noticeable: a real, impactful slowdown",
+                "Blocking: unacceptable for release"
             ]
         }
     }

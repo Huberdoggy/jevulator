@@ -1,4 +1,6 @@
 # tests/test_engine_offline.py
+import math
+
 from src.jevulator.engine import evaluate
 
 
@@ -28,8 +30,8 @@ def test_evaluate_assembles_all_three_types():
             "Which team": [{"token": "A", "prob": 0.7}, {"token": "B", "prob": 0.3}],
             "How severe": [
                 {"token": "A", "prob": 0.1},
-                {"token": "B", "prob": 0.8},
-                {"token": "C", "prob": 0.1},
+                {"token": "B", "prob": 0.3},
+                {"token": "C", "prob": 0.6},
             ],
         }
     )
@@ -50,4 +52,5 @@ def test_evaluate_assembles_all_three_types():
 
     assert result["answers"]["urgent"]["type"] == "noul"
     assert result["answers"]["team"]["choice"] in {"billing", "tech"}
-    assert result["answers"]["severity"]["score"] >= 1.0  # weighted toward "mid"/"high"
+    # assert result["answers"]["severity"]["score"] >= 1.0  # weighted toward "mid"/"high"
+    assert math.isclose(result["answers"]["severity"]["score"], 1.5)
