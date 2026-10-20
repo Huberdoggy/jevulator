@@ -3,7 +3,7 @@
     "questions": {
         "regression": {
             "type": "noul",
-            "instructions": "Does this data show a frame-time delta against baseline?"
+            "instructions": "Does this data show a frame-rate (fps) delta against baseline?"
         },
         "likely_cause": {
             "type": "choice",

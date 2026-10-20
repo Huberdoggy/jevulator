@@ -52,5 +52,4 @@ def test_evaluate_assembles_all_three_types():
 
     assert result["answers"]["urgent"]["type"] == "noul"
     assert result["answers"]["team"]["choice"] in {"billing", "tech"}
-    # assert result["answers"]["severity"]["score"] >= 1.0  # weighted toward "mid"/"high"
     assert math.isclose(result["answers"]["severity"]["score"], 1.5)
