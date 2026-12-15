@@ -1,0 +1,70 @@
+[
+  {
+    "source": "swarmui:z_image_turbo-Q6_K.gguf",
+    "task_id": "asset-01",
+    "component": "attention_lattice",
+    "filename": "attention_lattice.png",
+    "width": 768,
+    "height": 768,
+    "seed": 410101,
+    "prompt": "Top-down orthographic seamless tileable surface texture of wet obsidian bio-chitin and crystalline neural lattice casing, dark midnight slate ridges glistening with translucent moisture, delicate glowing cyan-teal and warm amber-gold bioluminescent micro-veins embedded in the grooves, macro material study, sharp focus edge to edge, evenly lit, plain continuous texture, no text, no watermark, no logos, no frame, no borders",
+    "generated_at": "2026-12-13T20:58:13.794269+00:00",
+    "baked_maps": {
+      "albedo": "attention_lattice_albedo.png",
+      "height": "attention_lattice_height.png",
+      "normal": "attention_lattice_normal.png",
+      "roughness": "attention_lattice_roughness.png",
+      "emissive": "attention_lattice_emissive.png"
+    }
+  },
+  {
+    "source": "swarmui:z_image_turbo-Q6_K.gguf",
+    "task_id": "asset-02",
+    "component": "cortical_membrane",
+    "filename": "cortical_membrane.png",
+    "width": 768,
+    "height": 768,
+    "seed": 410202,
+    "prompt": "Top-down orthographic seamless tileable material texture of wet organic cortical neural membrane tissue, deep abyssal indigo-black folds with glossy liquid clearcoat sheen and faint electric-cyan and seafoam bioluminescent capillary filaments glowing beneath translucent bio-gel, sharp macro focus, flat continuous surface texture, no text, no watermark, no logos, no frame, no borders",
+    "generated_at": "2026-12-13T20:59:25.966261+00:00",
+    "baked_maps": {
+      "albedo": "cortical_membrane_albedo.png",
+      "height": "cortical_membrane_height.png",
+      "normal": "cortical_membrane_normal.png",
+      "roughness": "cortical_membrane_roughness.png",
+      "emissive": "cortical_membrane_emissive.png"
+    }
+  },
+  {
+    "source": "swarmui:z_image_turbo-Q6_K.gguf",
+    "task_id": "asset-03",
+    "component": "checkpoint_nucleus",
+    "filename": "checkpoint_nucleus.png",
+    "width": 768,
+    "height": 768,
+    "seed": 410303,
+    "prompt": "Top-down orthographic seamless tileable surface texture of a dense bioluminescent neural core membrane, dark obsidian cellular chambers filled with glowing emerald-cyan and warm amber-gold synaptic plasma droplets, wet refractive gel highlights, sharp macro material detail, evenly illuminated continuous surface, no text, no watermark, no logos, no borders",
+    "generated_at": "2026-12-13T21:00:38.398029+00:00",
+    "baked_maps": {
+      "albedo": "checkpoint_nucleus_albedo.png",
+      "height": "checkpoint_nucleus_height.png",
+      "normal": "checkpoint_nucleus_normal.png",
+      "roughness": "checkpoint_nucleus_roughness.png",
+      "emissive": "checkpoint_nucleus_emissive.png"
+    }
+  },
+  {
+    "source": "swarmui:z_image_turbo-Q6_K.gguf",
+    "task_id": "asset-04",
+    "component": "neural_void_skybox",
+    "filename": "neural_void_skybox.png",
+    "width": 1024,
+    "height": 512,
+    "seed": 410404,
+    "prompt": "Wide 360-degree equirectangular panoramic view inside an ultra-dark abyssal neural cavern void, distant submerged translucent dark filaments and faint bioluminescent teal-indigo mist along the horizon, deep obsidian shadows dominating upper and lower hemispheres, subtle moody rim glow, clean atmospheric environment map, no bright center glare, no text, no watermark, no logos, no borders",
+    "generated_at": "2026-12-13T21:01:44.614705+00:00",
+    "baked_maps": {
+      "skybox": "neural_void_skybox.png"
+    }
+  }
+]

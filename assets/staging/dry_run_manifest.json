@@ -1,0 +1,46 @@
+[
+  {
+    "task_id": "asset-01",
+    "component": "attention_lattice",
+    "destination_filename": "attention_lattice.png",
+    "width": 768,
+    "height": 768,
+    "prompt": "Top-down orthographic seamless tileable surface texture of wet obsidian bio-chitin and crystalline neural lattice casing, dark midnight slate ridges glistening with translucent moisture, delicate glowing cyan-teal and warm amber-gold bioluminescent micro-veins embedded in the grooves, macro material study, sharp focus edge to edge, evenly lit, plain continuous texture, no text, no watermark, no logos, no frame, no borders",
+    "seed": 410101,
+    "is_skybox": false,
+    "staged_path": null
+  },
+  {
+    "task_id": "asset-02",
+    "component": "cortical_membrane",
+    "destination_filename": "cortical_membrane.png",
+    "width": 768,
+    "height": 768,
+    "prompt": "Top-down orthographic seamless tileable material texture of wet organic cortical neural membrane tissue, deep abyssal indigo-black folds with glossy liquid clearcoat sheen and faint electric-cyan and seafoam bioluminescent capillary filaments glowing beneath translucent bio-gel, sharp macro focus, flat continuous surface texture, no text, no watermark, no logos, no frame, no borders",
+    "seed": 410202,
+    "is_skybox": false,
+    "staged_path": null
+  },
+  {
+    "task_id": "asset-03",
+    "component": "checkpoint_nucleus",
+    "destination_filename": "checkpoint_nucleus.png",
+    "width": 768,
+    "height": 768,
+    "prompt": "Top-down orthographic seamless tileable surface texture of a dense bioluminescent neural core membrane, dark obsidian cellular chambers filled with glowing emerald-cyan and warm amber-gold synaptic plasma droplets, wet refractive gel highlights, sharp macro material detail, evenly illuminated continuous surface, no text, no watermark, no logos, no borders",
+    "seed": 410303,
+    "is_skybox": false,
+    "staged_path": null
+  },
+  {
+    "task_id": "asset-04",
+    "component": "neural_void_skybox",
+    "destination_filename": "neural_void_skybox.png",
+    "width": 1024,
+    "height": 512,
+    "prompt": "Wide 360-degree equirectangular panoramic view inside an ultra-dark abyssal neural cavern void, distant submerged translucent dark filaments and faint bioluminescent teal-indigo mist along the horizon, deep obsidian shadows dominating upper and lower hemispheres, subtle moody rim glow, clean atmospheric environment map, no bright center glare, no text, no watermark, no logos, no borders",
+    "seed": 410404,
+    "is_skybox": true,
+    "staged_path": null
+  }
+]

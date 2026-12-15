@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Frontend & runtime artifacts
+frontend/node_modules/
+frontend/dist/
+traces/
+assets/staging/*.png
+
