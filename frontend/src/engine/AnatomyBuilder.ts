@@ -85,8 +85,6 @@ export class AnatomyBuilder {
   private shockwaveColor = new THREE.Color('#22d3ee');
 
   private attentionTex: PBRTextureSet = {};
-  private membraneTex: PBRTextureSet = {};
-  private nucleusTex: PBRTextureSet = {};
 
   constructor(
     private readonly scene: THREE.Scene,
@@ -173,8 +171,6 @@ export class AnatomyBuilder {
       this.loadSet('checkpoint_nucleus', 1),
     ]);
     this.attentionTex = attn;
-    this.membraneTex = mem;
-    this.nucleusTex = nuc;
 
     if (sky) {
       this.scene.environment = sky;

@@ -1,1 +1,0 @@
-{"root":["./src/App.tsx","./src/main.tsx","./src/components/FixtureStudio.tsx","./src/components/TelemetryHud.tsx","./src/components/TraceScrubberBar.tsx","./src/engine/AnatomyBuilder.ts","./src/engine/NeuralSpindleScene.ts","./src/engine/VerletPhysics.ts","./src/engine/shaders/wetMembrane.ts","./src/types/telemetry.ts"],"version":"5.9.3"}

@@ -249,13 +249,14 @@ def bake_pbr_maps(source_path: Path, output_dir: Path, component: str, *, is_sky
     raw = Image.open(source_path).convert("RGB")
     arr = np.asarray(raw)
     tile = make_tileable(arr, horizontal_only=is_skybox)
-    albedo_path = output_dir / f"{component}_albedo.png"
-    Image.fromarray(tile, mode="RGB").save(albedo_path)
 
     if is_skybox:
         sky_path = output_dir / f"{component}.png"
         Image.fromarray(tile, mode="RGB").save(sky_path)
         return {"skybox": str(sky_path.name)}
+
+    albedo_path = output_dir / f"{component}_albedo.png"
+    Image.fromarray(tile, mode="RGB").save(albedo_path)
 
     lum = np.dot(tile.astype(np.float32), np.array([0.299, 0.587, 0.114], dtype=np.float32))
     lum_norm = (lum - lum.min()) / max(1e-6, lum.max() - lum.min())

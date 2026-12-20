@@ -225,6 +225,8 @@ __marimo__/
 # Frontend & runtime artifacts
 frontend/node_modules/
 frontend/dist/
+*.tsbuildinfo
 traces/
 assets/staging/*.png
+assets/staging/_raw/
 
