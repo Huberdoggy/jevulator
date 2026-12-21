@@ -1,6 +1,8 @@
-# Jevulator
+<p align="center">
+  <img src="./assets/banner.png" alt="Jevulator Banner" width="1280px" height="320px">
+</p>
 
-## Program Overview
+# Overview
 
 **Jevulator** is a no-API-key local emulation of [TypeSafe's Jev](https://docs.typesafe.ai/introduction) "System One" typed decision contract, backed by `llama-server` + **Qwen3.6-35B-A3B** and paired with an interactive 3D forward-pass telemetry visualizer.
 
@@ -16,7 +18,7 @@ Instead of generating free-form prose for every decision, Jevulator evaluates st
 
 ---
 
-## Developer Setup
+## Setup
 
 ### Prerequisites
 
